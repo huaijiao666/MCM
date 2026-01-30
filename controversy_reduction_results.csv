@@ -1,0 +1,25 @@
+controversy,season,system,actual_placement,predicted_placement,placement_change,reduced_controversy
+Jerry Rice,2,Rank Method,2,1,-1,False
+Jerry Rice,2,Percentage Method,2,1,-1,False
+Jerry Rice,2,Dynamic Weight System,2,1,-1,False
+Jerry Rice,2,Bottom-3 Judges' Save,2,1,-1,False
+Jerry Rice,2,Performance Bonus System,2,1,-1,False
+Jerry Rice,2,Combined Proposal,2,1,-1,False
+Billy Ray Cyrus,4,Rank Method,5,2,-3,False
+Billy Ray Cyrus,4,Percentage Method,5,2,-3,False
+Billy Ray Cyrus,4,Dynamic Weight System,5,2,-3,False
+Billy Ray Cyrus,4,Bottom-3 Judges' Save,5,8,3,True
+Billy Ray Cyrus,4,Performance Bonus System,5,2,-3,False
+Billy Ray Cyrus,4,Combined Proposal,5,2,-3,False
+Bristol Palin,11,Rank Method,3,5,2,True
+Bristol Palin,11,Percentage Method,3,1,-2,False
+Bristol Palin,11,Dynamic Weight System,3,1,-2,False
+Bristol Palin,11,Bottom-3 Judges' Save,3,5,2,True
+Bristol Palin,11,Performance Bonus System,3,1,-2,False
+Bristol Palin,11,Combined Proposal,3,1,-2,False
+Bobby Bones,27,Rank Method,1,1,0,False
+Bobby Bones,27,Percentage Method,1,1,0,False
+Bobby Bones,27,Dynamic Weight System,1,1,0,False
+Bobby Bones,27,Bottom-3 Judges' Save,1,1,0,False
+Bobby Bones,27,Performance Bonus System,1,1,0,False
+Bobby Bones,27,Combined Proposal,1,1,0,False
